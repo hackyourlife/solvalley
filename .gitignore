@@ -1,0 +1,6 @@
+*.sw?
+*.TERR
+*.bmp
+*.png
+build
+solvalley
